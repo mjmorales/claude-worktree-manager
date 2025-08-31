@@ -1,0 +1,8 @@
+.claude
+.mcp.json
+.history
+.DS_Store
+.serena
+mcp-go-debugger.log
+.claude-backup-*
+!delete_after_copying/**/*
